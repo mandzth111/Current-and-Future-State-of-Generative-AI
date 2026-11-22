@@ -53,7 +53,7 @@ The product's AI behavior is **simulated**. No AI model or API is connected.
 
 ## Demo Video
 
-**Draft demo (Google Drive):** [ADD GOOGLE DRIVE LINK]
+**Draft demo (Google Drive):** https://drive.google.com/drive/quota
 
 Viewing access has been granted to Emelia Hughes and Samuel Huang.
 
