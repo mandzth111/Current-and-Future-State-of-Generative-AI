@@ -1,4 +1,4 @@
-# AI-Use Disclosure (Draft)
+# AI-Use Disclosure
 
 ## Tools used
 
@@ -12,6 +12,7 @@
 - **Sample data:** Claude drafted the four fictional sample documents and the prepared (Wizard-of-Oz) results for each.
 - **Testing:** Claude ran the test cases in a headless browser (Playwright) at desktop and phone widths, and took the before-and-after screenshots.
 - **Writing:** Claude drafted the README, `revision.md`, and this disclosure, which I reviewed and edited.
+- **Final project:** Claude drafted `prd.md` and `implementation-ethics.md` from the prototype code, my test evidence and peer feedback, and my capstone research; I reviewed them against the submitted prototype and edited them.
 
 ## Representative prompts
 

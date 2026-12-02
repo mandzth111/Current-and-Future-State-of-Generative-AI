@@ -43,7 +43,7 @@ Input: the co-op annual report sample, with "23,400 meters" changed to "120,000 
 | Rating | Stayed **Match** | Changes to **No match**, with the rule "120,000 meters is outside the 10,000 to 80,000 target range" and a note that the rating changed |
 | Edited field | No sign that it differed from the source sentence still showing 23,400 | Tagged "Edited by you," with a warning that it no longer matches the source |
 | Copy | Copied "120,000 meters … Match" immediately | Locked until the edit is re-confirmed; then copies "120,000 meters … No match … 1 value(s) edited by reviewer" |
-| Screenshot | [before-edit-120000-meters.png](screenshots/before-edit-120000-meters.png) | [after-edit-120000-meters.png](screenshots/after-edit-120000-meters.png) |
+| Screenshot | [before-edit-120000-meters.png](before-edit-120000-meters.png) | [after-edit-120000-meters.png](after-edit-120000-meters.png) |
 
 The revision fixed the problem the reviewers reported: a copied profile can no longer pair a value with a rating that contradicts it.
 
